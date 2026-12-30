@@ -7,8 +7,6 @@
 
 I'm Oliver Paynter. I went from roofing to building AI that has to ask before it acts.
 
-<img src="https://komarev.com/ghpvc/?username=orpaynter&base=1000&label=visits%2C+counting+from+1%2C000&color=07152b&style=flat-square" alt="Visit counter, counting up from 1,000">
-
 ## The $40,000 boat
 
 You tell your AI to send $40,000 for a boat.
@@ -68,4 +66,4 @@ If you have a guess about what's in them, [send it to me](mailto:Ov@orpaynter.co
 [Ov@orpaynter.com](mailto:Ov@orpaynter.com)<br>
 [OrPaynter, Inc. on GitHub](https://github.com/Orpaynter-Inc)
 
-<sub>OrPaynter, Inc. Patent pending. The counter was set to start at 1,000 and goes up each time this page loads.</sub>
+<sub>OrPaynter, Inc. Patent pending.</sub>
