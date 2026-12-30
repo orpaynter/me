@@ -28,7 +28,7 @@ Here's [an order someone already approved](./boat/order.txt). This is its finger
 Check it yourself in a Mac or Linux terminal. You should get the same one.
 
 ```sh
-curl -s https://raw.githubusercontent.com/orpaynter/me/main/boat/order.txt | shasum -a 256
+curl -s https://raw.githubusercontent.com/orpaynter/me/main/boat/order.txt | (if command -v shasum >/dev/null 2>&1; then shasum -a 256; else sha256sum; fi)
 ```
 
 Now be the AI, and slip in the extra zero.
