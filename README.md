@@ -36,7 +36,8 @@ curl -s https://raw.githubusercontent.com/orpaynter/me/main/boat/order.txt | sha
 Now be the AI, and slip in the extra zero.
 
 ```sh
-curl -s https://raw.githubusercontent.com/orpaynter/me/main/boat/order.txt | sed 's/40,000/400,000/' | shasum -a 256
+curl -s https://raw.githubusercontent.com/orpaynter/me/main/boat/order.txt \
+  | sed 's/40,000/400,000/' | shasum -a 256
 ```
 
 The fingerprint changes. What got approved is no longer what's about to be sent, so it should never go out.
@@ -48,7 +49,7 @@ The order is made up, and this is the smallest piece of the idea. The rest isn't
 - It's called ORP-Hive. AI does the work, and a named person approves anything that can't be undone.
 - It can get better at the job. It can't give itself more authority.
 - Roofing is where it started, not where it stops.
-- So far it has only run on test data. It isn't for sale yet, and it has no paying customers.
+- It has passed its tests on made-up data, not on a customer's job. It isn't for sale yet, and nobody has paid for it.
 
 <details>
 <summary><b>What I won't tell you yet</b></summary>
