@@ -5,11 +5,9 @@
   <img src="./assets/header.webp" width="100%" alt="AI does the work. You decide what gets through. OrPaynter, Inc.">
 </picture>
 
-<br>
-
-<img align="right" src="https://komarev.com/ghpvc/?username=orpaynter&base=1000&label=visits%2C+counting+from+1%2C000&color=07152b&style=flat-square" alt="Visit counter, counting up from 1,000">
-
 I'm Oliver Paynter. I went from roofing to building AI that has to ask before it acts.
+
+<img src="https://komarev.com/ghpvc/?username=orpaynter&base=1000&label=visits%2C+counting+from+1%2C000&color=07152b&style=flat-square" alt="Visit counter, counting up from 1,000">
 
 ## The $40,000 boat
 
