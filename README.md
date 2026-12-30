@@ -1,188 +1,143 @@
 <p align="center">
-<img src="./assets/orpaynter-inc-banner.png" alt="OrPaynter, Inc." width="100%">
+  <img src="./assets/orpaynter-inc-banner.png" alt="OrPaynter, Inc." width="100%">
 </p>
 
 <p align="center">
-<img src="./assets/orpaynter-logo.png" alt="OrPaynter mark — gold OP ring with a light-blue point" width="112">
-</p>
-
-<p align="center">
-<a href="https://orpaynter.ai"><img src="https://img.shields.io/badge/ZeroQ-roofing_claims-C9A45C?labelColor=0B1F3F" alt="ZeroQ — roofing claims"></a>
-<a href="https://orpaynter.ai/audit.html"><img src="https://img.shields.io/badge/AI_drafts-humans_govern-C9A45C?labelColor=0B1F3F" alt="AI drafts. Humans govern."></a>
-<a href="https://orpaynter.ai/os"><img src="https://img.shields.io/badge/OrPaynter_OS-preview-A8E6FF?labelColor=0B1F3F" alt="OrPaynter OS — preview"></a>
-<img src="https://img.shields.io/badge/Patent--Pending-OrPaynter%2C_Inc.-C9A45C?labelColor=0B1F3F" alt="Patent-Pending — OrPaynter, Inc.">
+  <a href="https://orpaynter.ai"><img src="https://img.shields.io/badge/AI_drafts-you_govern-111111" alt="AI drafts. You govern."></a>
+  <a href="https://github.com/orpaynter/orpaynter-Overlay"><img src="https://img.shields.io/badge/Overlay-public_source-2F6F4E" alt="Public Overlay source"></a>
+  <img src="https://img.shields.io/badge/Patent--Pending-OrPaynter%2C_Inc.-555555" alt="Patent-Pending">
 </p>
 
 # Oliver Paynter
 
-**Founder & CEO, [OrPaynter, Inc.](https://github.com/Orpaynter-Inc)** · Roofer first · Building the Trust Rail for the Agentic Era
+**Founder, OrPaynter, Inc. Building O³.**
 
-I build the AI that can build AI, and the rail that keeps it accountable.
+O³ lets people see what they are going to do, what they did, why they did it, and how they did it. And it keeps the record of it forever.
 
-OrPaynter is a governance layer for AI work that has real consequences: work that moves money, sends messages, or changes records. AI does the drafting. A named human approves before anything moves. Every decision leaves a sealed record that someone else can check later.
+AI drafts. A named human approves. The record stays reconstructable.
 
-I started on roofs in Dallas–Fort Worth, so roofing insurance claims are where this gets proven first. They are not the limit of the company.
+## The $40,000 boat test
 
-<p align="center">
-<a href="https://orpaynter.ai"><b>ZeroQ</b></a> ·
-<a href="https://orpaynter.ai/#plans"><b>Plans</b></a> ·
-<a href="https://orpaynter.ai/zeroq"><b>Try the demo</b></a> ·
-<a href="https://orpaynter.ai/os"><b>OrPaynter OS</b></a> ·
-<a href="https://orpaynter.ai/audit.html"><b>How it's governed</b></a> ·
-<a href="mailto:Ov@orpaynter.com"><b>Talk to Oliver</b></a>
-</p>
+An office. An AI assistant that answers in two seconds. Total trust.
 
----
+The owner types: send $40,000 for a boat.
 
-## What's new · December 2026
+The AI sends $400,000. To Venezuela. One extra zero. No way back.
 
-| | |
-|---|---|
-| **ClaimFlow is now ZeroQ** | [orpaynter.ai](https://orpaynter.ai) is the ZeroQ storefront: insurance-claim software for roofers. You upload the job, ZeroQ builds a storm-damage claim packet, and you send it. *One roof for the whole loop.* |
-| **Plans are published** | Core $99/mo · Growth $297/mo · Command $997/mo, or yearly. A $99 founding price for one claim packet is offered to the first 100 buyers. OrPaynter, Inc. is seller of record. |
-| **Interactive ZeroQ demo** | [orpaynter.ai/zeroq](https://orpaynter.ai/zeroq) walks one claim through five steps: drop files in → automated processing → evidence to decision → human approval → package and dollars. All data is synthetic. |
-| **OrPaynter OS preview** | [orpaynter.ai/os](https://orpaynter.ai/os) is a 14-screen storyboard covering intake, analysis, processing, and separate views for contractors, homeowners, insurers, and admins. |
-| **Governance page** | [orpaynter.ai/audit.html](https://orpaynter.ai/audit.html) explains the governance layer in plain terms. |
-| **New identity** | The OrPaynter, Inc. wordmark and the gold OP mark above. |
-| **Code consolidation** | Canonical code is moving into the [Orpaynter-Inc](https://github.com/Orpaynter-Inc) organization. Product source is private. |
+Nothing about that AI was stupid. It was fast, confident, and wrong, and nobody stood between the instruction and the money.
 
----
+O³ is that somebody. Every consequential action stops at a gate: the exact destination, the exact amount, the exact document, the named human who approves it, shown before anything moves. No detail, no approval, no action. Then the approval itself is sealed, so anyone can check later what was approved, by whom, and whether what happened matches it.
 
-## The standard
+That is the whole product. Everything below is machinery for that one moment.
 
-<p align="center">
-<picture>
-<source media="(max-width: 600px)" srcset="./assets/orpaynter-banner-mobile.png">
-<img src="./assets/orpaynter-banner.png" alt="AI drafts. Humans govern. Oliver Paynter — Founder, Operator, Roofer first — building the Trust Rail for the Agentic Era. The standard: 01 Evidence, linked to the work. 02 Authority, owned by a human. 03 Proof, preserved in the record." width="100%">
-</picture>
-</p>
+## What O³ is
 
-| | | |
-|:---:|---|---|
-| **01** | **Evidence.** Linked to the work. | Every draft points back to the photos, estimates, weather, notes, and pricing it came from. |
-| **02** | **Authority.** Owned by a human. | A named person approves, rejects, or sends the work back. Agents can get more capable. They can never give themselves more authority. |
-| **03** | **Proof.** Preserved in the record. | The decision, the reviewer, the evidence, and the context are sealed together in a Decision Package that can be checked later. |
+O³ is the control layer for AI doing real world work: any company where an action has a consequence that cannot be reversed. Money sent. A claim filed. A contract signed. A machine ordered to move.
 
-> **Proof before action.**
+Roofing claims are the first proving ground. Roofing is not the limit of the company. The gate works anywhere an action cannot be unsent.
 
----
+Learning can make the system more competent. It cannot give itself more control.
 
-## One operating system, several products
+## The mascot
 
-Every OrPaynter product runs on the same foundation: **OrPaynter OS**, powered by **AGSI** (Adaptive Global Systems Infrastructure). The OS builds, coordinates, and audits specialized AI agents. Two rules apply everywhere:
+The OrPaynter robot, navy hoodie, gold P, dashboards live. Same gate, same rule: AI drafts, a named human approves.
 
-- **Foundergate.** A human signs off before money, messages, or records move.
-- **Decision Packages.** Each consequential decision is sealed with its evidence, so it can be reconstructed and verified.
+## The loop
 
-| Product | What it does |
-|---|---|
-| **[ZeroQ](https://orpaynter.ai)** | Flagship. Roofing and insurance claims, from storm to close: upload → sealed claim packet → you send it. |
-| **OrPaynter OS** | The control layer. It builds, coordinates, and audits the agents behind every product. [Preview](https://orpaynter.ai/os). |
-| **MorphoHive** | Multi-agent orchestration with threat-guarded routing. |
-| **SkyLine by OrPaynter** | Client-facing web app, planned for skyline.orpaynter.ai. |
-| **SkillBridge** | Diagnostic sprints and AI onboarding for teams. |
+Evidence in. Workflow. Human approval. Action. Sealed receipt out.
 
-ZeroQ is the only product with a public storefront. The others are earlier in the build.
-
----
-
-## How ZeroQ handles a claim
-
-A contractor doesn't lose claims for lack of photos. Claims get lost because the photos, estimates, weather data, notes, and pricing never come together into one package that a named person can stand behind.
-
-<p align="center">
-<picture>
-<source media="(max-width: 600px)" srcset="./assets/claimflow-workflow-mobile.png">
-<img src="./assets/claimflow-workflow.png" alt="The claim workflow: 01 Intake — gather the case. 02 AI draft — keep evidence linked. 03 Human gate — review, edit, approve. Not approved? Return to review. 04 Decision Package — lock the approved record." width="100%">
-</picture>
-</p>
+A stranger should be able to check that receipt without a vendor login. That is the product to prove.
 
 | Step | What happens | Who owns it |
 |---|---|---|
-| **01 · Intake** | Photos, files, notes, and claim details go into one case. | The job |
-| **02 · AI draft** | AI finds the gaps and builds a draft package with every item linked to its evidence. | The system |
-| **03 · Human gate** | A named person reviews, edits, approves, or sends it back. Nothing moves without that person. | The reviewer |
-| **04 · Decision Package** | The approved packet is sealed with its evidence and reviewer. You send it. | The record |
-| **Then · Learn** | Verified results can improve the next claim. | The owner |
+| Gather | Photos, files, notes, and job context enter one case. | The job |
+| Draft | AI organizes gaps and builds an evidence linked package. | The system |
+| Check | Independent checker roles attack the draft before a human ever sees it. | The checkers |
+| Gate | A named human approves, rejects, or returns the work. | The person |
+| Lock | Decision, approver, evidence, and hash stay together, sealed. | The record |
+| Learn | Verified results can inform the next cycle. | The owner |
 
----
+## Check a receipt yourself
 
-## Where it stands
+No login. No trust required. This is a real sealed receipt from the private unified prototype, run Dec 26, 2026 on synthetic data, labeled synthetic because it is:
 
-This is the honest status, not a pitch.
+```
+Receipt:    O3R-97993e8d92e5
+Hash:       97993e8d92e5d64ae6007b9ec8d9da4ab3814f54a43a369f7292b2168f607f9d
+Previous:   GENESIS
+Approvers:  SYN-ESTIMATOR, then SYN-PM
+Sealed by:  SYN-OWNER
+```
 
-- **Phase 1 preview.** The demo and OS screens use synthetic data and say so on the page.
-- **Not yet cleared for customer production.** The company's end-to-end acceptance check is still open, and new features are frozen until it passes.
-- **What has been proven so far:** account and privilege controls, a narrow payment-path integrity test, authenticated client access, and one supervised claim run on synthetic data. A second, independent check confirmed that run's receipt. That is engineering proof. It is not customer proof.
-- **Next milestones:** a supervised claim checked by an independent reviewer; then signup, email delivery, and account activation working end to end; then one real claim, with scope and fees agreed in writing, delivered and judged against that agreement.
-- **No customers, booked revenue, certifications, or accuracy figures are claimed.** A listed price is not revenue, and an inquiry is a conversation.
+Change one character anywhere in the approved package and the seal fails. That failure is the feature: a record that cannot be quietly rewritten after the fact.
 
----
+## What is proven so far
 
-## What the engineering has shown
+Dated engineering evidence. Not traction.
 
-These are dated test and engineering results, not traction.
+* **Loop 1, Llano River, sealed Nov 10, 2026.** Receipt ORP-RCPT-LOOP1-20261110-001. A read only public observation. Outside verification is still pending. Do not quote its crest numbers as verified.
+* **VerifyGate, Dec 25, 2026. 10 of 10.** A clean synthetic packet passed the gate and sealed. A changed recipient after sealing failed. A changed amount failed. A forged approver failed. Blocked egress, injected instructions, and secrets in the payload were all stopped before the gate.
+* **Unified prototype, Dec 26, 2026. 7 of 7.** Intake, roof report, named seats approving in order, owner seal, and tamper check ran as one flow instead of five separate apps. Receipt above.
+* **OMEGA, Dec 27, 2026.** A five role check standard (Discoverer, Skeptic, Adversarial, Guardian, Evaluator) matched an eight role pipeline on 200 synthetic worlds, F1 0.971, with unsupported claims cut from 3.17 per run to 0.10. The lesson: the adversarial and guardian checks do the work, not the headcount. OMEGA is now the check layer inside ORP-Hive. Synthetic only. No real world finding is claimed.
+* **The globe.** A zoomable world view, watched constantly, with satellites, flights, military, ocean traffic, cybersecurity, and weather as side tabs. It lives in orpaynter-Overlay, built on the open source OSIRIS globe, and it is the screen the gate watches from.
 
-| Evidence | What it shows | What it does not show |
+**Honest status: Gate 128 is RED. No product a stranger can buy and use today. Zero paying customers. Zero dollars collected. No booked revenue, certification, or customer count is claimed.**
+
+Next result that counts: one stranger pays, uses O³ on a real job, verifies the receipt from another phone, comes back, and tells another operator. Nothing else is the finish line.
+
+## One company, distinct jobs
+
+> The site explains. The globe shows. The hive moves work. OMEGA checks it. O³ proves approval.
+
+| Surface | Job | Boundary |
 |---|---|---|
-| **ORPA review gate** · v0.5.0-rc1 | 30/30 scenarios pass. Reviews are tied to a real identity, dissent stays visible, evidence keeps its source, and records can be verified elsewhere. Bad paths fail closed. Payments can't be changed from the console. | A customer pilot, a payment, or a production service. |
-| **AIA live loop** · Oct 2, 2026 | Two owner-approved runs kept their outputs, receipts, and measured results. The second run reused a rule verified in the first. | Customer revenue, a carrier submission, or general improvement in judgment. |
-| **Instruction learning** · Oct 2, 2026 | 25 sessions retained. Three improvements learned from history were applied and verified. Two were deferred. | A measured gain on new tasks. |
-| **World Portal / Overlay** · Sep 30–Oct 4, 2026 | A sealed job survived a restart. Recovery passed 124 focused tests and 13 runtime fault checks. | Outside action, a hosted multi-user service, or a customer claim. |
-| **Claim release path** | Release requires the governance gate. Trying to release directly fails closed. | Production-grade database guarantees or signed release artifacts. Those are still open. |
-| **Agent Factory** | Agents evolve in a sandbox kept separate from promotion. Approval is tied to the exact version approved. A good score can't approve itself. Core kernel: CI verified, 16/16 tests. | An independent security audit or a production control plane. |
-
----
+| [World / site](https://orpaynter.ai) | Discovery, proof, inquiry | An inquiry is not an order or a charge |
+| [Overlay](https://github.com/orpaynter/orpaynter-Overlay) | Place, time, public signals, preserved context | A view is not a survey, measured CAD, or execution authority |
+| ORP-Hive | Moves work from intake to package | Moving work is not approving it |
+| OMEGA | Attacks drafts before humans see them | A passed check is not a human approval |
+| O³ gate | Objective, policy, approval, durable sealed records | Workers cannot approve their own consequences |
+| Agent Factory | Evolve capability in a sandbox | Fitness never grants production authority |
+| Learning | Keep what measurement supports | Capability may grow. Authority may not self expand |
 
 ## How to read this account
 
-This account holds my founder build trail. The company's public face is [Orpaynter-Inc](https://github.com/Orpaynter-Inc). Repositories here include current, legacy, and experimental work, so the repo count doesn't measure finished products, and a newer demo doesn't outrank tested evidence.
+Repositories include canonical, legacy, and experimental source. The count is not a measure of finished products. Read them in this order. A newer demo does not outrank evidence.
 
 | Layer | Repos | Read as |
 |---|---|---|
-| **Canonical** (private) | AIA · claimflow · orpa · orpaynter-web · orpaynter-inc | Current product direction. Moving into the company org. |
-| **Company org** (private) | station · orpaynter-production-platform | Company-owned code under [Orpaynter-Inc](https://github.com/Orpaynter-Inc). |
-| **Private world** | orpaynter-Overlay · claimflow-app | World Portal and claim app source. Now private. |
-| **Operator stack** | agents · ai-agent-factory · orpaynter-agent-factory · orpaynter-mcp-server | Foremen, factory, and lead tooling. They never promote their own authority. |
-| **Map** | This repo | Start here if the account looks noisy. |
-| **Historical and forks** | `THE-ONE`, `Main`, `orpaynter-platform`, `website`, `ai-roofing-platform`, super-nexus experiments, CDN, starters, public forks | Earlier versions of the same idea, plus research forks. Not the current system of record. |
+| Canonical | [AIA](https://github.com/orpaynter/AIA) · [claimflow](https://github.com/orpaynter/claimflow) · [orpa](https://github.com/orpaynter/orpa) · [orpaynter-web](https://github.com/orpaynter/orpaynter-web) | Current product direction. Private until transfer. |
+| Public world | [orpaynter-Overlay](https://github.com/orpaynter/orpaynter-Overlay) · [claimflow-app](https://github.com/orpaynter/claimflow-app) | Inspectable source. Overlay credits [OSIRIS](https://github.com/simplifaisoul/osiris), a third party open source globe. |
+| Operator stack | [agents](https://github.com/orpaynter/agents) · [ai-agent-factory](https://github.com/orpaynter/ai-agent-factory) · [orpaynter-agent-factory](https://github.com/orpaynter/orpaynter-agent-factory) · [orpaynter-mcp-server](https://github.com/orpaynter/orpaynter-mcp-server) | Foremen, factory, and lead tooling. Not self promoting authority. |
+| Map | This repo | Canonical vs historical. Start here if the account looks noisy. |
+| Historical | `THE-ONE`, `Main`, `orpaynter-platform`, `website`, `ai-roofing-platform`, super-nexus experiments, CDN, starters | Earlier roofs of the same idea. Not the current system of record. |
 
----
+Company identity defines who we are. Canonical repositories define what the product does. Real jobs and tests define what works.
 
 ## Operating law
 
 1. The system drafts. A named human approves.
 2. Agents may get more competent. They may never give themselves more authority.
-3. Anything that touches money or customers needs a Decision Package and its evidence.
+3. Every approval shows the exact destination, amount, and document hash before it counts. No detail, no approval, no action.
 4. Synthetic demonstrations stay labeled synthetic.
 5. Checkout is not paid. Paid is not entitled. A package existing is not a package approved.
-6. Evolution may be automated. Authority escalation may not be self-approved.
-7. No accuracy, ROI, headcount, certification, uptime, or "investor ready" claims without proof from real work.
-
----
+6. Evolution may be automated. Authority escalation may not be self approved.
+7. No accuracy, ROI, headcount, certification, uptime, or investor ready claims without proof from real work.
 
 ## Company boundary
 
-**OrPaynter, Inc.** is a Delaware C-Corp that builds the software.
+**OrPaynter, Inc.** builds the software. Delaware C Corp.
 
-**Oliver's Roofing & Contracting** is the trade company and the domain foundation. Same founder. Not the same entity.
-
----
+**Oliver's Roofing and Contracting** is the trade company and the domain foundation. Same founder. Not the same entity.
 
 ## Build with us
 
-Roofing, claims, field operations, insurance, or governed AI: if faster systems should still leave a human clearly accountable, start here.
+Roofing, claims, field operations, insurance, or governed AI. If faster systems should still leave a human clearly accountable, start here.
 
 | | |
 |---|---|
-| **Product** | [orpaynter.ai](https://orpaynter.ai) — ZeroQ |
-| **Demo** | [orpaynter.ai/zeroq](https://orpaynter.ai/zeroq) |
-| **OS preview** | [orpaynter.ai/os](https://orpaynter.ai/os) |
-| **Governance** | [orpaynter.ai/audit.html](https://orpaynter.ai/audit.html) |
-| **Company** | [github.com/Orpaynter-Inc](https://github.com/Orpaynter-Inc) |
+| **Product** | [orpaynter.ai](https://orpaynter.ai) |
+| **Proof** | The receipts on this page, checkable without a login |
+| **Source** | [Overlay](https://github.com/orpaynter/orpaynter-Overlay) · [Company](https://github.com/Orpaynter-Inc) |
 | **Email** | [Ov@orpaynter.com](mailto:Ov@orpaynter.com) |
 
-<p align="center">
-<img src="./assets/orpaynter-logo.png" alt="OrPaynter mark" width="40"><br>
-<sub>OrPaynter, Inc. · Built on Trust. Powered by AI. · Patent-Pending · AI drafts. Humans govern.</sub>
-</p>
+<p align="center"><sub>OrPaynter, Inc. · O³ · Evidence-Governed AI. The Future Standard. · Patent-Pending. · AI drafts. You govern.</sub></p>
